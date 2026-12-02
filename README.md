@@ -56,7 +56,7 @@ python scripts/make_demo.py                     # GIFs for the project page
 5. **Other materials:** pull lattice constants from C2DB / JARVIS to model
    heterobilayers (lattice mismatch moiré), print two different spacings.
 
-## Hardware (~$60–90)
+## Hardware
 - Arduino Uno + CNC shield v3 + 2× A4988 drivers, 2× NEMA17 steppers, 12 V supply
 - GT2 belt + 20T/60T pulleys (twist axis, 0.0375°/step), T8 lead screw + carriage (slide, 2.5 µm/step)
 - 2× transparency sheets printed with a hexagonal dot lattice (a = 1 mm)
