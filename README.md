@@ -19,6 +19,14 @@ shows its diffraction. Three ML layers sit on top:
 | Control | PPO agent (Gymnasium env w/ unknown pivot, backlash, gear error) vs tuned PID | `twistlab/env.py`, `scripts/train_rl.py` |
 | Hardware | Arduino firmware + real-rig Gym env (webcam + serial) | `firmware/`, `twistlab/hardware.py` |
 
+## Where this went next
+
+This rig was stage 1 of a longer project. It continues in
+[moiremap](https://github.com/juye0nn/moiremap) (mapping twist and strain disorder with
+calibrated ML, real materials, database screening). The full story, including what
+failed and changed at each step, is in
+[moiremap/HISTORY.md](https://github.com/juye0nn/moiremap/blob/main/HISTORY.md).
+
 ## Quick start
 ```bash
 pip install -r requirements.txt
