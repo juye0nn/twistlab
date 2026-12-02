@@ -1,0 +1,8 @@
+simulated 8000 frames in 3s
+epoch  1  loss 2.0111  val: period err 14.68%  phase err 1.422 rad
+epoch  2  loss 0.2893  val: period err 15.01%  phase err 0.243 rad
+epoch  3  loss 0.0196  val: period err 2.85%  phase err 0.042 rad
+epoch  4  loss 0.0100  val: period err 4.47%  phase err 0.035 rad
+epoch  5  loss 0.0472  val: period err 7.63%  phase err 0.033 rad
+epoch  6  loss 0.0094  val: period err 1.75%  phase err 0.032 rad
+saved runs/moirenet.pt

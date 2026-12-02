@@ -1,0 +1,20 @@
+{
+  "rl_ppo": {
+    "success_rate": 0.95,
+    "median_steps_to_success": 15.0,
+    "median_final_period_err_pct": 1.1886602487889402,
+    "median_final_phase_err_rad": 0.07185352477385631
+  },
+  "pid": {
+    "success_rate": 0.98,
+    "median_steps_to_success": 15.0,
+    "median_final_period_err_pct": 1.206566305360195,
+    "median_final_phase_err_rad": 0.06610093614326562
+  },
+  "random": {
+    "success_rate": 0.05,
+    "median_steps_to_success": 18.5,
+    "median_final_period_err_pct": 43.56783773896411,
+    "median_final_phase_err_rad": 1.351878125703327
+  }
+}
